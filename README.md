@@ -1,20 +1,20 @@
 # DotKtX.Coroutines
 
 A CLR port of `kotlinx.coroutines` **1.11.0**, built from Kotlin MPP sources with
-`DotKt.Sdk.Mpp` **0.9.44-rc1**. The NuGet ID and assembly name are **DotKtX.Coroutines**;
+`DotKt.Sdk.Mpp` **0.9.44-rc2**. The NuGet ID and assembly name are **DotKtX.Coroutines**;
 the Kotlin package remains `kotlinx.coroutines`.
 
 ```xml
-<PackageReference Include="DotKtX.Coroutines" Version="[0.9.22-rc1]" />
+<PackageReference Include="DotKtX.Coroutines" Version="[0.9.22-rc2]" />
 ```
 
 The library targets `net8.0` and runs on .NET 8 or newer. Building it requires .NET SDK
 10 or later, the .NET 10 runtime required by DotKt, Java 21 or later, and the DotKt
 feed configured in `NuGet.config`.
-It requires `DotKtX.AtomicFU` **0.9.24-rc1** built with the same toolchain and exactly `DotKt.Stdlib` **0.9.44-rc1**.
-The full package version is `0.9.22-rc1+1.11.0`. NuGet uses `0.9.22-rc1` for restore and the package filename.
+It requires `DotKtX.AtomicFU` **0.9.24-rc2** built with the same toolchain and exactly `DotKt.Stdlib` **0.9.44-rc2**.
+The full package version is `0.9.22-rc2+1.11.0`. NuGet uses `0.9.22-rc2` for restore and the package filename.
 The published `0.9.7` package was built with SDK/Toolchain/Stdlib `0.9.25`; the
-current source uses `0.9.44-rc1`.
+current source uses `0.9.44-rc2`.
 NuGet IDs are case-insensitive, so a new package version separates the renamed CLR assembly from 0.9.2.
 
 ## Layout
@@ -45,7 +45,7 @@ bash scripts/pack.sh
 ```
 
 The DLL is written to `artifacts/bin/DotKtX.Coroutines/Release/net8.0/DotKtX.Coroutines.dll`.
-The package is written to `artifacts/packages/DotKtX.Coroutines.0.9.22-rc1.nupkg`.
+The package is written to `artifacts/packages/DotKtX.Coroutines.0.9.22-rc2.nupkg`.
 
 For local validation before publication, first run `bash scripts/pack.sh`
 in `dotktx.atomicfu`, then supply its package directory:
