@@ -20,7 +20,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="DotKtX.AtomicFU" Version="[0.9.25-rc2]" />
+    <PackageReference Include="DotKtX.AtomicFU" Version="$(DotKtXAtomicFUVersion)" />
     <None Include="../../LICENSE.txt" Pack="true" PackagePath="/" />
     <None Include="../../NOTICE.txt" Pack="true" PackagePath="/" />
   </ItemGroup>

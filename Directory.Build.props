@@ -2,6 +2,7 @@
   <PropertyGroup>
     <TargetFramework>net8.0</TargetFramework>
     <Nullable>disable</Nullable>
+    <DotKtXAtomicFUVersion>[0.9.25-rc2]</DotKtXAtomicFUVersion>
     <IsPackable>false</IsPackable>
     <!-- Keep generated files outside source sets and isolate each project's intermediates. -->
     <BaseOutputPath>$(MSBuildThisFileDirectory)artifacts/bin/$(MSBuildProjectName)/</BaseOutputPath>
