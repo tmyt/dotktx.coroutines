@@ -20,7 +20,7 @@ without publishing. The release workflow attaches the original packages to GitHu
 
 ## Release order and retries
 
-Release DotKt and AtomicFU first. Tag builds use the pinned GitHub Release assets without waiting for NuGet indexing.
+Release DotKt and AtomicFU first. The release workflow uses pinned GitHub assets for PRs and tags without waiting for NuGet indexing.
 
 After a partial upload, use **Re-run failed jobs** on the original run. Do not dispatch again or
 rebuild: the publish job must reuse the original `unsigned-nupkgs` artifact.
