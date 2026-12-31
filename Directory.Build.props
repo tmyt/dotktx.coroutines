@@ -2,7 +2,7 @@
   <PropertyGroup>
     <TargetFramework>net8.0</TargetFramework>
     <Nullable>disable</Nullable>
-    <DotKtXAtomicFUVersion>[0.9.25-rc2]</DotKtXAtomicFUVersion>
+    <DotKtXAtomicFUVersion>[0.9.25]</DotKtXAtomicFUVersion>
     <DotKtXAtomicFUCompilerVersion>0.1.0</DotKtXAtomicFUCompilerVersion>
     <IsPackable>false</IsPackable>
     <!-- Keep generated files outside source sets and isolate each project's intermediates. -->
