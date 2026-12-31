@@ -31,7 +31,7 @@ jobs:
           distribution: temurin
           java-version: '21'
       - name: Use the pinned GitHub release packages
-        uses: tmyt/dotkt/.github/actions/release-feed@f40af51e693ae1c08f2accf10c1eeb66ccda0987
+        uses: tmyt/dotkt/.github/actions/release-feed@a8233307ce0a23fd2669c9ca971749919d2fcb27
       - name: Verify
         run: bash scripts/verify.sh
       - name: Pack the verified Release build
