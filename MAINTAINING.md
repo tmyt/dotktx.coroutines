@@ -20,7 +20,11 @@ without publishing. The release workflow attaches the original packages to GitHu
 
 ## Release order and retries
 
-Release DotKt and AtomicFU first. The release workflow uses pinned GitHub assets for PRs and tags without waiting for NuGet indexing.
+PR and tag builds use the pinned GitHub Releases for the DotKt SDK and the
+AtomicFU runtime. The AtomicFU compiler plugin is versioned independently.
+When changing `DotKtXAtomicFUCompilerVersion`, use a version available on
+NuGet.org. The plugin is private to the Coroutines build; applications only
+need the runtime.
 
 After a partial upload, use **Re-run failed jobs** on the original run. Do not dispatch again or
 rebuild: the publish job must reuse the original `unsigned-nupkgs` artifact.
