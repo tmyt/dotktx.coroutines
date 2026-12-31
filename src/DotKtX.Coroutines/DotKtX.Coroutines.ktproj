@@ -21,6 +21,7 @@
 
   <ItemGroup>
     <PackageReference Include="DotKtX.AtomicFU" Version="$(DotKtXAtomicFUVersion)" />
+    <PackageReference Include="DotKtX.AtomicFU.Compiler" Version="$(DotKtXAtomicFUCompilerVersion)" PrivateAssets="all" />
     <None Include="../../LICENSE.txt" Pack="true" PackagePath="/" />
     <None Include="../../NOTICE.txt" Pack="true" PackagePath="/" />
   </ItemGroup>
