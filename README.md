@@ -13,7 +13,9 @@ Reference the package from NuGet.org:
 The library targets `net8.0` and runs on .NET 8 or newer. Building it requires .NET SDK
 10 or later, the .NET 10 runtime required by DotKt, Java 21 or later, and access
 to NuGet.org.
-It requires `DotKtX.AtomicFU` **0.9.25** and `DotKt.Stdlib` **0.9.45** or later.
+The published `0.9.23` package requires `DotKtX.AtomicFU` **0.9.25** and `DotKt.Stdlib` **0.9.45**.
+Packages built from this source specify a minimum for their direct Stdlib dependency.
+AtomicFU 0.9.25 still pins Stdlib to 0.9.45; 0.9.x releases have no ABI guarantee.
 `DotKtX.AtomicFU.Compiler` **0.1.0** is used only to build the library; consumers do not need it.
 The full package version is `0.9.23+1.11.0`. NuGet uses `0.9.23` for restore and the package filename.
 The published `0.9.7` package was built with SDK/Toolchain/Stdlib `0.9.25`; the
